@@ -9,6 +9,8 @@
 
 ## 📸 Preview
 
+<img width="368" height="614" alt="MOUSE_COACH_IMG" src="https://github.com/user-attachments/assets/4b4d6a2b-cbb3-495c-85c3-72cadc250f6b" />
+
 
 ## 🚀 Funcionalidades
 
